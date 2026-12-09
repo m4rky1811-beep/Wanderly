@@ -1,0 +1,6 @@
+@codespaces_blank_HostAddress = http://localhost:5117
+
+GET {{codespaces_blank_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
